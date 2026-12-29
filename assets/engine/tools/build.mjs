@@ -47,7 +47,7 @@ async function variant(single,title) {
   }).replaceAll('{{title}}',()=>asText(title))
     .replace('<!--p3d:styles-->',()=>styles.join('\n')).replace('<!--p3d:app-->',()=>scripts.join('\n'))
   const engineLicense=source('PRODUCT-SHOWCASE-LICENSE.txt')
-  let license=single?'\n<!-- Show3D\n'+engineLicense.replaceAll('--','—')+'\n-->\n':''
+  let license=single?'\n<!-- ProductPage3D\n'+engineLicense.replaceAll('--','—')+'\n-->\n':''
   if (!single) files.set('PRODUCT-SHOWCASE-LICENSE.txt',Buffer.from(engineLicense))
   if (hasThree) {
     const text=source('node_modules/three/LICENSE')

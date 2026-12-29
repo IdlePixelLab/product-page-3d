@@ -1,14 +1,16 @@
-# Show3D
+# ProductPage3D
 
-[中文](README.md) · [Offline demos](https://raw.githubusercontent.com/IdlePixelLab/show3d/main/docs/show3d-demos.zip) · [Skill ZIP](https://github.com/IdlePixelLab/show3d/archive/refs/heads/main.zip) · [MIT](LICENSE)
+[中文](README.md) · [Offline demos](https://raw.githubusercontent.com/IdlePixelLab/product-page-3d/main/docs/product-page-3d-demos.zip) · [Skill ZIP](https://github.com/IdlePixelLab/product-page-3d/archive/refs/heads/main.zip) · [MIT](LICENSE)
 
-Build a product experience around the action that explains it. This repository is both a Codex Skill and a standalone toolkit for interactive 3D pages, product films, GLB export, and browser-based quality checks.
+**Turn any product into a cinematic 3D website.**
+
+Use ProductPage3D as a Codex skill or a standalone Three.js toolkit. Build interactive product pages, direct product films, export GLB models and test real interactions in a browser.
 
 ![ORBE lens and PULSE rhythm machine rendered in a browser](docs/preview.jpg)
 
 ## Two hands-on examples
 
-[Download and extract the demos](https://raw.githubusercontent.com/IdlePixelLab/show3d/main/docs/show3d-demos.zip) and open either HTML file in a browser. If you have the source alone, follow the setup below to build the demos. Both examples are fictional products with Chinese controls.
+[Download and extract the demos](https://raw.githubusercontent.com/IdlePixelLab/product-page-3d/main/docs/product-page-3d-demos.zip) and open either HTML file in a browser. If you have the source alone, follow the setup below to build the demos. Both examples are fictional products with Chinese controls.
 
 - **[ORBE 50](assets/examples/orbe/piece/main.js)** — Drag the lens to open or close its eleven blades. Choose 结构 to separate the assembly or 取景 to focus on a flower. The depth-of-field effect is illustrative.
 - **[PULSE 08](assets/examples/pulse/piece/main.js)** — Program 24 physical pads, vary tempo and tone, and export a WAV loop. Tapping active controls can produce sound.
@@ -20,14 +22,16 @@ The examples share runtime modules. Each owns its visuals, controls, geometry, p
 From your project root, run the following command once.
 
 ```sh
-git clone --depth 1 https://github.com/IdlePixelLab/show3d.git .agents/skills/show3d
+git clone --depth 1 https://github.com/IdlePixelLab/product-page-3d.git .agents/skills/product-page-3d
 ```
 
-You can also [download the Skill ZIP](https://github.com/IdlePixelLab/show3d/archive/refs/heads/main.zip) and extract it. Rename `show3d-main` to `show3d`. Place the entire folder containing `SKILL.md` in your workspace as `.agents/skills/show3d/`. The entry point should be `.agents/skills/show3d/SKILL.md`. Back up local edits before replacing an existing version.
+You can also [download the Skill ZIP](https://github.com/IdlePixelLab/product-page-3d/archive/refs/heads/main.zip) and extract it. Rename `product-page-3d-main` to `product-page-3d`. Place the entire folder containing `SKILL.md` in your workspace as `.agents/skills/product-page-3d/`. The entry point should be `.agents/skills/product-page-3d/SKILL.md`. Back up local edits before replacing an existing version.
+
+Upgrading from Show3D? Back up the old skill folder outside `.agents/skills/` before installing the new version. Existing standalone projects need no migration.
 
 Open the project in Codex. If the skill is missing, check the directory depth and restart Codex. See the [Codex skill guide](https://developers.openai.com/codex/skills/). Try this request.
 
-> Use `$show3d` to make a product page for a folding reading lamp. Let visitors drag the arm and see where light falls on a book. Make the interaction work on desktop and touch screens. Deliver editable source and offline HTML.
+> Use `$product-page-3d` to make a product page for a folding reading lamp. Let visitors drag the arm and see where light falls on a book. Make the interaction work on desktop and touch screens. Deliver editable source and offline HTML.
 
 ## Use the toolkit directly
 

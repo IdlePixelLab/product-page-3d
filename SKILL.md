@@ -1,9 +1,9 @@
 ---
-name: show3d
-description: Show3D 三维产品秀。用于制作或改进交互式 3D 产品页、建模与材质校准、产品动画和网页操作实录。Use for interactive 3D product pages, model calibration, product films and browser demos. 普通图文排版和纯文案任务无需调用。
+name: product-page-3d
+description: ProductPage3D 三维产品发布引擎。用于制作或改进交互式 3D 产品页、建模与材质校准、产品动画和网页操作实录。Use for interactive 3D product pages, model calibration, product films and browser demos. 普通图文排版和纯文案任务无需调用。
 ---
 
-# Show3D · 三维产品秀
+# ProductPage3D · 三维产品发布引擎
 
 复用工程方法，把省下的时间用于这件产品独有的体验。遵循本次用户的范围、素材、时限和风格。只给型号也可启动，先查项目与一手资料。仅在真实歧义或授权会改变交付时提问。
 

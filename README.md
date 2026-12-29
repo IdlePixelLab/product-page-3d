@@ -1,14 +1,16 @@
-# Show3D · 三维产品秀
+# ProductPage3D · 三维产品发布引擎
 
-[English](README.en.md) · [下载离线示例](https://raw.githubusercontent.com/IdlePixelLab/show3d/main/docs/show3d-demos.zip) · [安装包](https://github.com/IdlePixelLab/show3d/archive/refs/heads/main.zip) · [工程手册](assets/engine/WORKFLOW.md) · [MIT](LICENSE)
+[English](README.en.md) · [下载离线示例](https://raw.githubusercontent.com/IdlePixelLab/product-page-3d/main/docs/product-page-3d-demos.zip) · [安装包](https://github.com/IdlePixelLab/product-page-3d/archive/refs/heads/main.zip) · [工程手册](assets/engine/WORKFLOW.md) · [MIT](LICENSE)
 
-**用一句话启动一件可交互的 3D 产品作品。** 在 Codex 里输入 `$show3d` 和产品名，或在命令行直接使用随附的 Three.js 工具。模型、网页交互、镜头动画和 GLB 导出可以共用同一份几何与动作。
+**让每一款产品，都拥有电影级的三维交互网页。**
+
+在 Codex 里输入 `$product-page-3d` 和产品名，或在命令行直接使用随附的 Three.js 工具。模型、网页交互、镜头动画和 GLB 导出可以共用同一份几何与动作。
 
 ![两件原创样例的浏览器截图，左为 ORBE 50 可调光圈镜头，右为 PULSE 08 鼓机](docs/preview.jpg)
 
 ## 先动手玩
 
-[下载两份离线网页](https://raw.githubusercontent.com/IdlePixelLab/show3d/main/docs/show3d-demos.zip)，完整解压后用 Chrome 或 Safari 打开 HTML。无需安装开发工具。实时三维需要 WebGL 2。
+[下载两份离线网页](https://raw.githubusercontent.com/IdlePixelLab/product-page-3d/main/docs/product-page-3d-demos.zip)，完整解压后用 Chrome 或 Safari 打开 HTML。无需安装开发工具。实时三维需要 WebGL 2。
 
 | 示例 | 第一个动作 | 观察结果 |
 | --- | --- | --- |
@@ -17,25 +19,27 @@
 
 ## 在 Codex 里用
 
-**安装一次。** 在要做产品页的项目根目录打开终端，运行下面的命令。也可以[下载 Skill](https://github.com/IdlePixelLab/show3d/archive/refs/heads/main.zip)，把解压后的 `show3d-main` 改名为 `show3d`，将整个文件夹放入项目的 `.agents/skills/`。
+**安装一次。** 在要做产品页的项目根目录打开终端，运行下面的命令。也可以[下载 Skill](https://github.com/IdlePixelLab/product-page-3d/archive/refs/heads/main.zip)，把解压后的 `product-page-3d-main` 改名为 `product-page-3d`，将整个文件夹放入项目的 `.agents/skills/`。
 
 ```sh
-git clone --depth 1 https://github.com/IdlePixelLab/show3d.git .agents/skills/show3d
+git clone --depth 1 https://github.com/IdlePixelLab/product-page-3d.git .agents/skills/product-page-3d
 ```
 
-**确认安装。** 应该能看到 `.agents/skills/show3d/SKILL.md`。在这个项目里打开 Codex，输入 `$show3d`。若没有出现，重启 Codex 并检查解压时是否多套了一层目录。可参考 [Codex 技能说明](https://developers.openai.com/codex/skills/)。
+**确认安装。** 应该能看到 `.agents/skills/product-page-3d/SKILL.md`。在这个项目里打开 Codex，输入 `$product-page-3d`。若没有出现，重启 Codex 并检查解压时是否多套了一层目录。可参考 [Codex 技能说明](https://developers.openai.com/codex/skills/)。
+
+**从旧版升级。** 如果项目里已安装 Show3D，先将旧技能目录移到 `.agents/skills/` 之外备份，再按上面的步骤安装新版。已有的独立产品工程无需迁移。
 
 **复制这句话开始。**
 
 ```text
-$show3d 为一盏折叠阅读灯做交互产品页。让我拖动灯臂，看光斑落到书页上。
+$product-page-3d 为一盏折叠阅读灯做交互产品页。让我拖动灯臂，看光斑落到书页上。
 在桌面和手机上验证拖动、松手和复位，交付离线网页与可编辑工程。
 ```
 
 有现成网页时，可以指定要保留的内容和最希望改好的动作。
 
 ```text
-$show3d 继续完善当前相机页。保留首页构图，让机顶快门拨盘真的能转。
+$product-page-3d 继续完善当前相机页。保留首页构图，让机顶快门拨盘真的能转。
 在试拍画面里用同一辆移动的车，对比 1/30 秒与 1/500 秒的效果。
 ```
 
