@@ -1,0 +1,26 @@
+[
+  {
+    "part": [
+      "base",
+      "x"
+    ],
+    "expected": 48,
+    "tolerance": 0.01,
+    "label": "Base width",
+    "source": "Local fixture drawing, mm"
+  },
+  {
+    "part": [
+      "cover",
+      "x"
+    ],
+    "over": [
+      "base",
+      "x"
+    ],
+    "expected": 1,
+    "tolerance": 0.001,
+    "label": "Cover to base width",
+    "source": "Local fixture design"
+  }
+]

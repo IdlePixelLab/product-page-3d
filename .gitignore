@@ -1,0 +1,19 @@
+# Local build and test products
+node_modules/
+dist/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.log
+private/
+raw/
+secrets/
+.vscode/
+.idea/

@@ -1,0 +1,31 @@
+{
+  "name": "show3d-project",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node tools/run.mjs dev",
+    "build": "node tools/run.mjs build",
+    "preview": "node tools/run.mjs preview",
+    "check": "node tools/run.mjs check",
+    "poster": "node tools/run.mjs poster",
+    "stills": "node tools/run.mjs stills",
+    "movie": "node tools/run.mjs movie",
+    "record": "node tools/run.mjs record",
+    "model": "node tools/run.mjs model",
+    "pack": "node tools/run.mjs pack",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright-core": "1.56.1",
+    "sharp": "0.35.5"
+  }
+}

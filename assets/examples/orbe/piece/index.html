@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>{{title}}</title>
+<!--p3d:styles-->
+</head>
+<body>
+<main id="paper">
+<header>
+<div class="mark" aria-label="Orbe"><svg width="36" height="30" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><ellipse cx="14" cy="15" rx="12" ry="12"/><ellipse cx="19" cy="15" rx="12" ry="12"/><ellipse cx="24" cy="15" rx="10" ry="12"/></svg> ORBE</div>
+<nav aria-label="观察方式" hidden>
+<button data-mode="0" aria-pressed="true">镜身</button>
+<button data-mode="1" aria-pressed="false">结构</button>
+<button data-mode="2" aria-pressed="false">取景</button>
+</nav>
+</header>
+<section class="intro">
+<div class="eyebrow"><i></i> PRIME LENS &nbsp; / &nbsp; Nº 01</div>
+<h1 aria-label="50 毫米">50<em>mm</em></h1>
+<div class="writing">
+<h2 id="title">焦点之外，亦是风景。</h2>
+<p id="story">转动光圈环，观察十一枚叶片的开合。</p>
+</div>
+<div class="actions" hidden>
+<button id="film"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="11" stroke="currentColor"/><path d="M10 8L16 12L10 16Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg><span>观看短片</span></button>
+<button id="reset" hidden aria-label="回到初始镜身">复位</button>
+</div>
+</section>
+<div class="stage" hidden>
+<div class="shadow"></div>
+<canvas id="optic" aria-label="可水平拖动光圈的三维镜头"></canvas>
+</div>
+<div id="still"><img src="{{asset:optic.webp}}" alt="ORBE 50 毫米镜头，十一叶片光圈处于 ƒ/2.8"></div>
+<canvas id="field" aria-label="不同景深下的花朵插画"></canvas>
+<button id="focus" hidden>对焦远处</button>
+<footer>
+<div class="plate">
+<output for="aperture" id="number">ƒ/2.8</output>
+<small>APERTURE</small>
+</div>
+<div class="scale" hidden>
+<div class="notches"></div>
+<div class="stops" aria-hidden="true"><span>1.4</span><span>2</span><span>2.8</span><span>4</span><span>5.6</span><span>8</span><span>11</span><span>16</span></div>
+<input id="aperture" type="range" min="0" max="700" value="200" step="1" aria-label="光圈值">
+</div>
+<div class="hint"><div>50 mm &nbsp; F1.4 &nbsp; ASPH.</div><small>原创概念镜头 · 光学效果示意</small></div>
+</footer>
+</main>
+<!--p3d:app-->
+</body>
+</html>

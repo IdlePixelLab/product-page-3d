@@ -1,0 +1,6 @@
+{
+  "title": "三维测试件",
+  "check": {
+    "contextSelector": "#sample"
+  }
+}

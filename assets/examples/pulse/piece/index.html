@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>{{title}}</title>
+<!--p3d:styles-->
+</head>
+<body>
+<main id="unit">
+<header>
+<div class="type"><svg viewBox="0 0 57 22" fill="currentColor" aria-hidden="true"><path d="M7 0H17L10 22H0ZM20 0H30L23 22H13ZM33 0H43L36 22H26ZM46 0H56L49 22H39Z"/></svg> AUDIO LAB <sup>08</sup></div>
+<div class="headcopy">随身鼓机 <span></span> 八步循环</div>
+<button id="save" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2V14M4 8L10 14L16 8M2 14V18H18V14"/></svg>导出 WAV</button>
+</header>
+<h1 aria-label="Pulse"><svg viewBox="0 0 954 206" role="img" aria-label="PULSE">
+<g fill="currentColor" transform="translate(43 2) skewX(-12)">
+<path fill-rule="evenodd" d="M0 0H124Q182 0 182 64Q182 129 124 129H66V202H0ZM66 47V83H99Q115 83 115 64Q115 47 99 47Z"/>
+<path d="M187 0H253V129Q253 152 279 152Q305 152 305 129V0H371V127Q371 202 278 202Q187 202 187 127Z"/>
+<path d="M380 0H446V149H527V202H380Z"/>
+<path d="M648 62Q643 43 615 43Q594 43 594 54Q594 64 626 69Q718 78 718 135Q718 202 623 202Q527 202 527 131H594Q600 156 627 156Q651 156 651 144Q651 132 611 128Q527 117 527 63Q527 0 619 0Q710 0 713 62Z"/>
+<path d="M724 0H909V48H790V76H894V123H790V152H908V202H724Z"/>
+</g></svg></h1>
+<canvas id="scope" aria-hidden="true"></canvas>
+<div id="stage" hidden><div class="cast"></div><canvas id="deck" aria-label="鼓机三维视图，可拖动旋钮，点按键帽"></canvas></div>
+<div id="pads" role="group" aria-label="步进编辑器，方向键移动，空格键切换"></div>
+<noscript><img src="{{asset:instrument.webp}}" alt="PULSE 08 随身鼓机和三排步进键"><p>三条音轨，八个步进。逐格点亮底鼓、军鼓与踩镲，组成一个节奏循环。启用脚本即可演奏。</p></noscript>
+<section id="controls" hidden>
+<p id="hint" role="status">轻点键帽写入节拍，转动旋钮改变声音。</p>
+<div class="console">
+<button id="play" aria-pressed="false"><span class="icon"></span><span class="label">播放循环</span></button>
+<div class="params">
+<label><span>速度 <b id="tempo">108</b> BPM</span><input type="range" id="bpm" min="70" max="160" value="108" step="1" aria-label="速度 BPM"></label>
+<label><span>音色 <b id="value">52</b> %</span><input type="range" id="tone" min="0" max="100" value="52" step="1" aria-label="音色"></label>
+</div>
+<div class="choices">
+<button id="shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6C13 6 11 18 21 18M3 18Q8 18 10 14M14 9Q16 6 21 6M17 2L21 6L17 10M17 14L21 18L17 22"/></svg>换节奏</button>
+<button id="reset" aria-label="恢复初始节奏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10A8 8 0 1 1 6 17M4 4V10H10"/></svg><span>复位</span></button>
+</div>
+</div>
+</section>
+</main>
+<!--p3d:app-->
+</body>
+</html>

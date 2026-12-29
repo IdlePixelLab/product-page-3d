@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<link rel="icon" href="data:,">
+<!--p3d:styles-->
+</head>
+<body>
+<main>
+<h1>{{title}}</h1>
+<p>铰链测试件 · 用滑杆或方向键调整开合角度。</p>
+<p id="fallback">当前为静态说明。测试件由一块底板和一块绕长边转动的薄板组成。</p>
+<canvas id="sample" aria-label="双层测试件的三维视图" hidden></canvas>
+<label hidden>开合角度 <input id="angle" type="range" min="0" max="135" value="54"><output for="angle">54°</output></label>
+</main>
+<!--p3d:app-->
+</body>
+</html>

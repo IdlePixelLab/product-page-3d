@@ -1,0 +1,26 @@
+[
+  {
+    "label": "外径",
+    "part": [
+      "engraved-rim",
+      "x"
+    ],
+    "expected": 79.7,
+    "tolerance": 0.05,
+    "source": "ORBE 原创设计，镜口截面直径 79.7 mm"
+  },
+  {
+    "label": "光圈环相对外径",
+    "part": [
+      "aperture-ring",
+      "x"
+    ],
+    "over": [
+      "engraved-rim",
+      "x"
+    ],
+    "expected": 0.985,
+    "tolerance": 0.01,
+    "source": "ORBE 原创设计，光圈环直径 78.48 mm"
+  }
+]

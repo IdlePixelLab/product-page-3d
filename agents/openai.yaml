@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show3D · 三维产品秀"
+  short_description: "复用建模、拍摄、验收与打包工具，独立设计每款产品的视觉和交互"
+  default_prompt: "使用 $show3d，为这款新品制作原创三维发布体验。先找到它独有的交互，再按需使用引擎并验收交付。"

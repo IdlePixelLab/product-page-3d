@@ -1,0 +1,6 @@
+{
+  "title": "PULSE 08 · 随身鼓机",
+  "check": {
+    "contextSelector": "#deck"
+  }
+}

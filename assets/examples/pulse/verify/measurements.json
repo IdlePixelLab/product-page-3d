@@ -1,0 +1,26 @@
+[
+  {
+    "part": [
+      "shell",
+      "x"
+    ],
+    "expected": 208,
+    "tolerance": 0.08,
+    "label": "机壳宽度",
+    "source": "原创设计图，208 mm"
+  },
+  {
+    "part": [
+      "pad-0",
+      "x"
+    ],
+    "over": [
+      "pad-7",
+      "x"
+    ],
+    "expected": 1,
+    "tolerance": 0.001,
+    "label": "首尾步进键等宽",
+    "source": "原创建模约束"
+  }
+]
